@@ -22,4 +22,4 @@ clang-tidy -p build --warnings-as-errors='*' test/test_hprint.cpp example/demo.c
 
 The version lives in `CMakeLists.txt` (`project(... VERSION x.y.z)`); `.github/bump-version x.y.z` copies it into the
 header's `HPRINT_VERSION_*` macros, and a test fails if the two disagree. Rename `## [Unreleased]` in `CHANGELOG.md` to
-the new version, commit `Release vx.y.z`, tag `vx.y.z` and push the tag: the release workflow publishes it.
+the new version, commit `HPrint vx.y.z`, tag `vx.y.z` and push the tag: the release workflow publishes it.
