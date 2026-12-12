@@ -6,6 +6,8 @@
 
 **Minimal, header-only C++ utility for printing centred terminal headers.**
 
+![The bundled demo.cpp and its output: centred headers with character, string and UTF-8 borders in a 120-column terminal](docs/images/demo.png)
+
 ## Features
 
 - Header-only (simply include and go)
